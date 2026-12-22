@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - SSN College of Engineering</title>
+</head>
+
+<body>
+
+    <header>
+        <img src="images/ssn-logo.jpeg"
+     alt="SSN College Logo"
+     width="150">
+        <h1>SSN College of Engineering</h1>
+        <h2>Online Learning Management System</h2>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="courses.html">Courses</a> |
+            <a href="faculty.html">Faculty</a> |
+            <a href="resources.html">Resources</a> |
+            <a href="events.html">Events</a> |
+            <a href="register.html">Register</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Student Registration Form</h2>
+        <p>Fill in the details below to register for an online course.</p>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your full name" required minlength="3">
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="example@email.com" required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="10-digit mobile number"
+                    pattern="[0-9]{10}" required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+                <br><br>
+
+                <label for="address">Address:</label><br>
+                <textarea id="address" name="address" rows="4" cols="40"
+                    placeholder="Enter your address" required></textarea>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Course Information</legend>
+
+                <label for="course">Select Course:</label><br>
+                <select id="course" name="course" required>
+                    <option value="">-- Choose a Course --</option>
+                    <option value="Nuclear Physics">Nuclear Physics</option>
+                    <option value="Psychology">Psychology and Human Behaviour</option>
+                    <option value="Robotics">Robotics and Artificial Intelligence</option>
+                    <option value="Chemistry">Advanced Chemistry</option>
+                    <option value="Criminal Psychology">Criminal Psychology</option>
+                </select>
+                <br><br>
+
+                <label for="qualification">Current Qualification:</label><br>
+                <input type="text" id="qualification" name="qualification"
+                    placeholder="e.g. Higher Secondary">
+                <br><br>
+
+                <label for="experience">Previous Learning Experience (Years):</label><br>
+                <input type="number" id="experience" name="experience"
+                    min="0" max="30" value="0">
+                <br><br>
+
+                <label for="website">Personal Website (Optional):</label><br>
+                <input type="url" id="website" name="website"
+                    placeholder="https://example.com">
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+
+                <label for="reason">Why do you want to join this course?</label><br>
+                <textarea id="reason" name="reason" rows="4" cols="40"
+                    placeholder="Tell us about your interests"></textarea>
+                <br><br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the terms and conditions.</label>
+
+            </fieldset>
+
+            <br>
+
+            <input type="submit" value="Submit Registration">
+            <input type="reset" value="Clear Form">
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SSN College of Engineering. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
